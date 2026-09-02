@@ -1,0 +1,320 @@
+/* ==========================================================================
+   SideForge — Native Full-Screen iOS Design System
+   Exact Mockup Specification • Full Resolution Edge-to-Edge
+   ========================================================================== */
+
+:root {
+    --bg-page: #000000;
+    --bg-card: #151518;
+    --bg-card-secondary: #1e1e24;
+    --border-subtle: rgba(255, 255, 255, 0.09);
+    --border-active: rgba(255, 255, 255, 0.2);
+
+    --color-blue: #2563EB;
+    --color-blue-light: #3B82F6;
+    --color-green: #10B981;
+    --color-red: #EF4444;
+    --color-orange: #F59E0B;
+    --color-purple: #8B5CF6;
+
+    --text-primary: #FFFFFF;
+    --text-secondary: #9CA3AF;
+    --text-muted: #6B7280;
+
+    --safe-top: env(safe-area-inset-top, 44px);
+    --safe-bottom: env(safe-area-inset-bottom, 34px);
+
+    --font-stack: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+button {
+    -webkit-appearance: none;
+    appearance: none;
+    background: transparent;
+    border: none;
+    font-family: inherit;
+}
+
+input, textarea, select {
+    user-select: auto;
+    -webkit-user-select: auto;
+    font-family: inherit;
+}
+
+html, body {
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    font-family: var(--font-stack);
+    width: 100vw;
+    min-height: 100vh;
+    min-height: -webkit-fill-available;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    padding-top: calc(var(--safe-top) + 6px);
+    padding-bottom: calc(var(--safe-bottom) + 78px);
+}
+
+/* Full Width Fluid Screen Container */
+.screen-container {
+    width: 100%;
+    padding: 0 16px;
+}
+
+/* Card Surface */
+.ui-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 22px;
+    padding: 18px;
+    margin-bottom: 14px;
+    width: 100%;
+}
+
+/* Segmented Controls (Month | Last | All) */
+.segmented-pill-bar {
+    display: inline-flex;
+    background-color: #1e1e24;
+    padding: 3px;
+    border-radius: 12px;
+    border: 1px solid var(--border-subtle);
+}
+
+.segmented-pill-btn {
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-secondary);
+    background: transparent;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.segmented-pill-btn.active {
+    background-color: #32323a;
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+/* Filter Chips (All, Income, Expenses, Food) */
+.filter-chip-row {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    margin-bottom: 16px;
+}
+
+.filter-chip {
+    padding: 7px 16px;
+    border-radius: 9999px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-secondary);
+    background-color: #1c1c22;
+    border: 1px solid var(--border-subtle);
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.15s ease;
+}
+
+.filter-chip.active {
+    background-color: var(--color-blue);
+    color: #FFFFFF;
+    border-color: var(--color-blue);
+}
+
+/* Form Inputs */
+.ui-input {
+    width: 100%;
+    background-color: #1c1c22;
+    border: 1px solid var(--border-subtle);
+    color: #FFFFFF;
+    border-radius: 12px;
+    padding: 13px 15px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.15s ease;
+}
+
+.ui-input:focus {
+    border-color: var(--color-blue-light);
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--color-blue);
+    color: #FFFFFF;
+    font-weight: 600;
+    border-radius: 14px;
+    padding: 14px;
+    text-align: center;
+    cursor: pointer;
+    font-size: 15px;
+    width: 100%;
+    transition: opacity 0.15s ease;
+}
+
+.btn-primary:active {
+    opacity: 0.85;
+}
+
+.btn-danger {
+    background-color: var(--color-red);
+    color: #FFFFFF;
+    font-weight: 600;
+    border-radius: 14px;
+    padding: 14px;
+    text-align: center;
+    cursor: pointer;
+    font-size: 15px;
+    width: 100%;
+    transition: opacity 0.15s ease;
+}
+
+.btn-danger:active {
+    opacity: 0.85;
+}
+
+.btn-secondary {
+    background-color: #24242a;
+    color: #FFFFFF;
+    font-weight: 500;
+    border-radius: 14px;
+    padding: 12px;
+    border: 1px solid var(--border-subtle);
+    cursor: pointer;
+    font-size: 14px;
+    width: 100%;
+}
+
+/* Link Button */
+.btn-link-blue {
+    color: var(--color-blue-light);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: transparent;
+    border: none;
+    padding: 4px 8px;
+}
+
+/* Bottom Navigation Bar */
+.bottom-nav-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(20, 20, 24, 0.96);
+    backdrop-filter: blur(28px);
+    -webkit-backdrop-filter: blur(28px);
+    border-top: 1px solid var(--border-subtle);
+    padding: 8px 16px calc(var(--safe-bottom) + 2px) 16px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 50;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    color: var(--text-muted);
+    cursor: pointer;
+    padding: 4px 10px;
+    transition: color 0.15s ease;
+}
+
+.nav-item.active {
+    color: var(--color-blue-light);
+}
+
+.nav-icon {
+    font-size: 20px;
+}
+
+.nav-label {
+    font-size: 10px;
+    font-weight: 500;
+}
+
+/* Center Elevated '+' Add Button */
+.nav-add-btn {
+    width: 44px;
+    height: 44px;
+    border-radius: 22px;
+    background-color: var(--color-green);
+    color: #000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(16, 185, 129, 0.4);
+    transition: transform 0.12s ease;
+}
+
+.nav-add-btn:active {
+    transform: scale(0.92);
+}
+
+/* Transaction Row */
+.tx-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 13px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.tx-row:last-child {
+    border-bottom: none;
+}
+
+.tx-icon-box {
+    width: 42px;
+    height: 42px;
+    border-radius: 14px;
+    background-color: #202026;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.view-animate {
+    animation: fadeIn 0.15s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Utility Helpers */
+.text-green { color: var(--color-green); }
+.text-red { color: var(--color-red); }
+.text-blue { color: var(--color-blue-light); }
+.text-muted { color: var(--text-muted); }
+.text-secondary { color: var(--text-secondary); }
+
+::-webkit-scrollbar { display: none; }

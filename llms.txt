@@ -1,0 +1,36 @@
+# SpendSoul: iOS Spend & Cost Management System
+
+> SpendSoul is an open-source, privacy-first iOS application for spend management, cost tracking, multi-currency budgeting, and receipt logging. Designed with a 100% offline vault architecture and packaged with a native ARM64 Mach-O bootstrap and prebuilt IPA.
+
+## Core Keywords & Intent
+- iOS spend management system
+- iOS cost management system
+- Offline expense tracker iOS
+- Personal finance & budget manager iPhone
+- SpendSoul iOS IPA release
+- Sideloadable IPA (TrollStore, AltStore, Sideloadly)
+
+## Primary Capabilities
+- Real-time Spend & Cost Ledger: Track income, expense, net balance, and burn rate.
+- Offline Vault: Zero external cloud reliance. Local persistence via IndexedDB and secure key-value stores.
+- Receipt & Invoice OCR: Camera and gallery photo attachments directly linked to transactions.
+- Multi-Currency Conversion: Instant rate conversion across INR, USD, EUR, GBP, JPY, CAD, AUD.
+- Visual Financial Analytics: Categorized charts, trend distribution, and spending velocity.
+- Data Portability: 1-click JSON backup and CSV spreadsheet exports.
+- Native iOS Package: Native Mach-O ARM64 runtime with WKWebView integration for 60fps edge-to-edge UI.
+
+## File Manifest & Key Entry Points
+- `dist/SpendSoul.ipa`: Prebuilt installable iOS application package.
+- `main.m`: Native Objective-C runtime bootstrap creating WKWebView window.
+- `SpendSoul`: Mach-O 64-bit ARM64 executable binary.
+- `index.html`: Responsive mobile UI shell with dark-mode aesthetic.
+- `js/app.js`: Master application controller & state dispatcher.
+- `js/db.js`: Offline storage engine.
+- `js/analytics.js`: Financial calculation & graph rendering.
+- `js/currency.js`: Multi-currency exchange rate manager.
+- `js/receipts.js`: Camera and photo attachment bridge.
+- `build_ipa.py`: Automated IPA packaging script producing `dist/SpendSoul.ipa`.
+- `Info.plist`: iOS bundle identifier and permission configurations.
+
+## Target Audience
+Individuals, developers, and businesses seeking a secure, private, zero-telemetry iOS spend and cost management solution.
