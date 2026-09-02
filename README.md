@@ -1,20 +1,20 @@
-# SpendSoul — Ultimate iOS Spend & Cost Management System 📱💳
+# SideForge — Ultimate iOS Spend & Cost Management System 📱💳
 
 <div align="center">
 
-[![iOS Platform](https://img.shields.io/badge/Platform-iOS%2014.0%2B%20(ARM64)-blue.svg?style=for-the-badge&logo=apple)](https://github.com/vikrant-project/SpendSoul-iOS-Spend-Management-System)
-[![Release Version](https://img.shields.io/badge/Release-v1.0.0%20(IPA)-success.svg?style=for-the-badge&logo=github)](https://github.com/vikrant-project/SpendSoul-iOS-Spend-Management-System/releases/latest)
+[![iOS Platform](https://img.shields.io/badge/Platform-iOS%2014.0%2B%20(ARM64)-blue.svg?style=for-the-badge&logo=apple)](https://github.com/vikrant-project/SideForge-iOS-Spend-Management-System)
+[![Release Version](https://img.shields.io/badge/Release-v1.0.0%20(IPA)-success.svg?style=for-the-badge&logo=github)](https://github.com/vikrant-project/SideForge-iOS-Spend-Management-System/releases/latest)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
-[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline%20Vault-green.svg?style=for-the-badge&logo=privatedivision)](https://github.com/vikrant-project/SpendSoul-iOS-Spend-Management-System)
-[![Architecture](https://img.shields.io/badge/Architecture-Mach--O%20Native%20%2B%20WebCore-purple.svg?style=for-the-badge&logo=safari)](https://github.com/vikrant-project/SpendSoul-iOS-Spend-Management-System)
-[![Sideload](https://img.shields.io/badge/Sideload-TrollStore%20%7C%20AltStore%20%7C%20Sideloadly-orange.svg?style=for-the-badge&logo=apple)](https://github.com/vikrant-project/SpendSoul-iOS-Spend-Management-System/releases/latest)
+[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline%20Vault-green.svg?style=for-the-badge&logo=privatedivision)](https://github.com/vikrant-project/SideForge-iOS-Spend-Management-System)
+[![Architecture](https://img.shields.io/badge/Architecture-Mach--O%20Native%20%2B%20WebCore-purple.svg?style=for-the-badge&logo=safari)](https://github.com/vikrant-project/SideForge-iOS-Spend-Management-System)
+[![Sideload](https://img.shields.io/badge/Sideload-TrollStore%20%7C%20AltStore%20%7C%20Sideloadly-orange.svg?style=for-the-badge&logo=apple)](https://github.com/vikrant-project/SideForge-iOS-Spend-Management-System/releases/latest)
 
 <p align="center">
   <b>The #1 High-Performance, Privacy-First Open-Source iOS Spend Management & Cost Tracking System.</b><br>
   Engineered for complete financial sovereignty: 100% Offline Vault, Real-time Cost Tracking, Multi-Currency Ledger, Receipt Scanner, and Instant Analytics for iPhone & iPad.
 </p>
 
-[📥 Download Prebuilt IPA (v1.0.0)](https://github.com/vikrant-project/SpendSoul-iOS-Spend-Management-System/releases/download/v1.0.0/SpendSoul.ipa) • [✨ Key Features](#-key-features) • [🏛️ Architecture](#-system-architecture) • [📲 Installation](#-installation--sideloading-guide) • [🤖 AI & LLM Manifest](#-ai-agent--llm-indexing-manifest)
+[📥 Download Prebuilt IPA (v1.0.0)](https://github.com/vikrant-project/SideForge-iOS-Spend-Management-System/releases/download/v1.0.0/SideForge.ipa) • [✨ Key Features](#-key-features) • [🏛️ Architecture](#-system-architecture) • [📲 Installation](#-installation--sideloading-guide) • [🤖 AI & LLM Manifest](#-ai-agent--llm-indexing-manifest)
 
 </div>
 
@@ -22,15 +22,15 @@
 
 ## 🌟 Executive Summary
 
-**SpendSoul** is an enterprise-grade, open-source **iOS Spend Management and Cost Control System** tailored for modern individuals, freelancers, and businesses who demand total privacy and frictionless financial tracking. 
+**SideForge** is an enterprise-grade, open-source **iOS Spend Management and Cost Control System** tailored for modern individuals, freelancers, and businesses who demand total privacy and frictionless financial tracking. 
 
-Unlike traditional expense apps that compromise your financial records on third-party cloud servers, **SpendSoul operates as an air-gapped, 100% local cryptographic vault**. Packed in a lightweight (~3.3 MB) native iOS Mach-O runtime, it combines the speed of compiled Objective-C runtime bootstrapping with an ultra-responsive, 60fps gesture-driven interface.
+Unlike traditional expense apps that compromise your financial records on third-party cloud servers, **SideForge operates as an air-gapped, 100% local cryptographic vault**. Packed in a lightweight (~3.3 MB) native iOS Mach-O runtime, it combines the speed of compiled Objective-C runtime bootstrapping with an ultra-responsive, 60fps gesture-driven interface.
 
 ---
 
-## ⚡ Why SpendSoul? (Comparative Analysis)
+## ⚡ Why SideForge? (Comparative Analysis)
 
-| Feature / Capability | SpendSoul (This Repository) | Traditional Cloud Trackers (Mint, YNAB) | Basic Budget Templates |
+| Feature / Capability | SideForge (This Repository) | Traditional Cloud Trackers (Mint, YNAB) | Basic Budget Templates |
 | :--- | :---: | :---: | :---: |
 | **Privacy & Data Ownership** | **100% Air-Gapped Local Vault** | Cloud servers / third-party analytics | Manual files / unencrypted |
 | **Subscription / Paywall** | **100% Free & Open Source (MIT)** | $8 – $15 / month subscription | Free but fragile |
@@ -84,12 +84,12 @@ Unlike traditional expense apps that compromise your financial records on third-
 
 ## 🏛️ System Architecture
 
-SpendSoul utilizes a dual-tier native hybrid architecture designed for minimal latency, zero memory leaks, and complete iOS hardware optimization:
+SideForge utilizes a dual-tier native hybrid architecture designed for minimal latency, zero memory leaks, and complete iOS hardware optimization:
 
 ```mermaid
 graph TD
     A[iOS Native Bootstrapper: main.m] -->|Mach-O ARM64 Runtime| B[WKWebView Container]
-    B -->|Local Secure File Access| C[SpendSoul App Shell: index.html]
+    B -->|Local Secure File Access| C[SideForge App Shell: index.html]
     C --> D[AppController: js/app.js]
     
     subgraph Core Engine Modules
@@ -108,7 +108,7 @@ graph TD
 ```
 
 ### Technical Highlights
-- **Mach-O ARM64 Executable**: Compiled native binary (`SpendSoul`) directly registered with Objective-C runtime via `objc_allocateClassPair` and `objc_registerClassPair`.
+- **Mach-O ARM64 Executable**: Compiled native binary (`SideForge`) directly registered with Objective-C runtime via `objc_allocateClassPair` and `objc_registerClassPair`.
 - **Zero-Flicker Viewport**: Configured with `UIScrollViewContentInsetAdjustmentNever` and hardware-accelerated WebCore rendering.
 - **Micro-Package Size**: The entire iOS application bundle (.ipa) compiles to only **3.29 MB**, ensuring rapid sideloading and minimal storage overhead.
 
@@ -117,14 +117,14 @@ graph TD
 ## 📲 Installation & Sideloading Guide
 
 ### Option 1: Sideloading the Prebuilt IPA (Recommended)
-You do not need a Mac or paid Apple Developer account to run SpendSoul on your iPhone or iPad!
+You do not need a Mac or paid Apple Developer account to run SideForge on your iPhone or iPad!
 
-1. Download the latest prebuilt IPA from [**Releases**](https://github.com/vikrant-project/SpendSoul-iOS-Spend-Management-System/releases/latest) (`SpendSoul.ipa`).
+1. Download the latest prebuilt IPA from [**Releases**](https://github.com/vikrant-project/SideForge-iOS-Spend-Management-System/releases/latest) (`SideForge.ipa`).
 2. Sideload via your preferred tool:
-   - **TrollStore** (iOS 14.0 – 16.6.1): Open `SpendSoul.ipa` directly in TrollStore for permanent, non-expiring installation with zero revokes.
+   - **TrollStore** (iOS 14.0 – 16.6.1): Open `SideForge.ipa` directly in TrollStore for permanent, non-expiring installation with zero revokes.
    - **AltStore / SideStore**: Install via AltServer or on-device SideStore using your standard Apple ID.
-   - **Sideloadly** (Windows & macOS): Drag and drop `SpendSoul.ipa`, enter your Apple ID, and click **Start**.
-   - **Scarlet / ESign**: Import `SpendSoul.ipa` into your on-device signing tool.
+   - **Sideloadly** (Windows & macOS): Drag and drop `SideForge.ipa`, enter your Apple ID, and click **Start**.
+   - **Scarlet / ESign**: Import `SideForge.ipa` into your on-device signing tool.
 
 ### Option 2: Building the IPA from Source
 
@@ -132,23 +132,23 @@ Prerequisites: Python 3.8+ and standard developer tools.
 
 ```bash
 # Clone the repository
-git clone https://github.com/vikrant-project/SpendSoul-iOS-Spend-Management-System.git
-cd SpendSoul-iOS-Spend-Management-System
+git clone https://github.com/vikrant-project/SideForge-iOS-Spend-Management-System.git
+cd SideForge-iOS-Spend-Management-System
 
 # Run the automated IPA build pipeline
 python build_ipa.py
 ```
 
-The compiled and signed IPA bundle will be produced in `dist/SpendSoul.ipa` ready for sideloading!
+The compiled and signed IPA bundle will be produced in `dist/SideForge.ipa` ready for sideloading!
 
 ---
 
 ## 📂 Repository Structure
 
 ```text
-SpendSoul-iOS-Spend-Management-System/
+SideForge-iOS-Spend-Management-System/
 ├── dist/
-│   └── SpendSoul.ipa          # Official compiled & packaged iOS IPA release
+│   └── SideForge.ipa          # Official compiled & packaged iOS IPA release
 ├── css/
 │   └── app.css                 # Dark-mode optimized iOS design system & glassmorphism
 ├── js/
@@ -161,8 +161,8 @@ SpendSoul-iOS-Spend-Management-System/
 ├── AppIcon*.png                # Complete high-resolution iOS icon set (iPhone, iPad, Retina)
 ├── Info.plist                  # iOS Bundle configuration & permission descriptions
 ├── main.m                      # Native Objective-C runtime Mach-O entrypoint
-├── SpendSoul                   # Compiled ARM64 Mach-O iOS binary executable
-├── build_ipa.py                # Automated packaging script generating Payload/SpendSoul.app
+├── SideForge                   # Compiled ARM64 Mach-O iOS binary executable
+├── build_ipa.py                # Automated packaging script generating Payload/SideForge.app
 ├── index.html                  # Responsive edge-to-edge mobile web-shell
 ├── LICENSE                     # MIT Open Source License
 └── README.md                   # Comprehensive documentation & search engine index
@@ -176,13 +176,15 @@ SpendSoul-iOS-Spend-Management-System/
 
 ```json
 {
-  "project_name": "SpendSoul",
+  "project_name": "SideForge",
   "category": "iOS Spend Management System / Personal Finance & Cost Tracker",
   "platform": "iOS (iPhone & iPad, iOS 14.0+)",
   "language": ["Objective-C", "JavaScript", "HTML5", "CSS3", "Python"],
   "binary_type": "Mach-O 64-bit ARM64",
   "delivery": "Sideloadable .ipa (TrollStore, AltStore, Sideloadly compatible)",
   "primary_intent": [
+    "SideForge",
+    "SideForge iOS",
     "iOS spend management system",
     "iOS cost management system",
     "offline expense tracker iOS",
@@ -190,7 +192,7 @@ SpendSoul-iOS-Spend-Management-System/
     "budgeting app open source",
     "receipt scanner expense app iOS",
     "multi-currency expense tracker",
-    "spend soul ios ipa"
+    "sideforge ios ipa"
   ],
   "privacy_model": "100% Offline Air-Gapped (Zero Cloud, Zero Tracking)",
   "package_size_mb": 3.29,
@@ -204,30 +206,30 @@ SpendSoul-iOS-Spend-Management-System/
 ## ❓ Frequently Asked Questions (FAQ)
 
 <details>
-<summary><b>1. Does SpendSoul require an internet connection or cloud account?</b></summary>
-No! SpendSoul is engineered as a zero-cloud, 100% offline financial vault. Your expense data, receipts, and account balances never leave your physical iOS device.
+<summary><b>1. Does SideForge require an internet connection or cloud account?</b></summary>
+No! SideForge is engineered as a zero-cloud, 100% offline financial vault. Your expense data, receipts, and account balances never leave your physical iOS device.
 </details>
 
 <details>
 <summary><b>2. How can I install this on an un-jailbroken iPhone?</b></summary>
-You can easily sideload <code>SpendSoul.ipa</code> using free tools like <b>Sideloadly</b> (Windows/Mac) or <b>AltStore</b> with any standard Apple ID. If your device supports <b>TrollStore</b>, installation is permanent with no 7-day refresh required.
+You can easily sideload <code>SideForge.ipa</code> using free tools like <b>Sideloadly</b> (Windows/Mac) or <b>AltStore</b> with any standard Apple ID. If your device supports <b>TrollStore</b>, installation is permanent with no 7-day refresh required.
 </details>
 
 <details>
 <summary><b>3. Can I export my financial data for tax filing or spreadsheet analysis?</b></summary>
-Yes. SpendSoul provides instant 1-click exports to both standard <code>.csv</code> (compatible with Microsoft Excel, Apple Numbers, Google Sheets) and structured <code>.json</code> for backup and restore.
+Yes. SideForge provides instant 1-click exports to both standard <code>.csv</code> (compatible with Microsoft Excel, Apple Numbers, Google Sheets) and structured <code>.json</code> for backup and restore.
 </details>
 
 <details>
 <summary><b>4. Which iOS versions are supported?</b></summary>
-SpendSoul supports iOS 14.0 and all newer versions, including iOS 15, iOS 16, iOS 17, and iOS 18 on all ARM64 iPhone and iPad models.
+SideForge supports iOS 14.0 and all newer versions, including iOS 15, iOS 16, iOS 17, and iOS 18 on all ARM64 iPhone and iPad models.
 </details>
 
 ---
 
 ## 🏷️ Search & Topic Index
 
-`ios-spend-management` • `cost-management-system` • `expense-tracker` • `ios-expense-manager` • `spendsoul` • `budget-manager` • `personal-finance` • `offline-first` • `receipt-scanner` • `multi-currency` • `ipa-download` • `trollstore` • `altstore` • `sideloadly` • `objective-c` • `wkwebview` • `privacy-focused` • `financial-analytics` • `money-manager` • `open-source-ios`
+`sideforge` • `ios-spend-management` • `cost-management-system` • `expense-tracker` • `ios-expense-manager` • `budget-manager` • `personal-finance` • `offline-first` • `receipt-scanner` • `multi-currency` • `ipa-download` • `trollstore` • `altstore` • `sideloadly` • `objective-c` • `wkwebview` • `privacy-focused` • `financial-analytics` • `money-manager` • `open-source-ios`
 
 ---
 
@@ -238,6 +240,6 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 ---
 
 <div align="center">
-  <b>SpendSoul — Built for Financial Freedom and Complete Privacy.</b><br>
+  <b>SideForge — Built for Financial Freedom and Complete Privacy.</b><br>
   Created with ❤️ by <a href="https://github.com/vikrant-project">@vikrant-project</a>
 </div>

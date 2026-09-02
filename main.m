@@ -80,11 +80,11 @@ static void appDidFinishLaunching(id self, SEL _cmd, id application, id launchOp
 
 int main(int argc, char *argv[]) {
     id nsObjClass = objc_getClass("NSObject");
-    Class delegateClass = objc_allocateClassPair(nsObjClass, "SpendSoulAppDelegate", 0);
+    Class delegateClass = objc_allocateClassPair(nsObjClass, "SideForgeAppDelegate", 0);
     SEL didFinishSel = sel_registerName("application:didFinishLaunchingWithOptions:");
     class_addMethod(delegateClass, didFinishSel, (void (*)(void))appDidFinishLaunching, "v@:@@");
     objc_registerClassPair(delegateClass);
 
-    id delegateName = ((id (*)(id, SEL, const char*))objc_msgSend)(objc_getClass("NSString"), sel_registerName("stringWithUTF8String:"), "SpendSoulAppDelegate");
+    id delegateName = ((id (*)(id, SEL, const char*))objc_msgSend)(objc_getClass("NSString"), sel_registerName("stringWithUTF8String:"), "SideForgeAppDelegate");
     return UIApplicationMain(argc, argv, NULL, delegateName);
 }

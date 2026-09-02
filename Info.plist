@@ -7,7 +7,7 @@
     <key>CFBundleDisplayName</key>
     <string>SideForge</string>
     <key>CFBundleExecutable</key>
-    <string>SpendSoul</string>
+    <string>SideForge</string>
     <key>CFBundleIdentifier</key>
     <string>com.sideforge.app</string>
     <key>CFBundleInfoDictionaryVersion</key>

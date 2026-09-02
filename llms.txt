@@ -1,13 +1,15 @@
-# SpendSoul: iOS Spend & Cost Management System
+# SideForge: iOS Spend & Cost Management System
 
-> SpendSoul is an open-source, privacy-first iOS application for spend management, cost tracking, multi-currency budgeting, and receipt logging. Designed with a 100% offline vault architecture and packaged with a native ARM64 Mach-O bootstrap and prebuilt IPA.
+> SideForge is an open-source, privacy-first iOS application for spend management, cost tracking, multi-currency budgeting, and receipt logging. Designed with a 100% offline vault architecture and packaged with a native ARM64 Mach-O bootstrap and prebuilt IPA.
 
 ## Core Keywords & Intent
+- SideForge
+- SideForge iOS
 - iOS spend management system
 - iOS cost management system
 - Offline expense tracker iOS
 - Personal finance & budget manager iPhone
-- SpendSoul iOS IPA release
+- SideForge iOS IPA release
 - Sideloadable IPA (TrollStore, AltStore, Sideloadly)
 
 ## Primary Capabilities
@@ -20,16 +22,16 @@
 - Native iOS Package: Native Mach-O ARM64 runtime with WKWebView integration for 60fps edge-to-edge UI.
 
 ## File Manifest & Key Entry Points
-- `dist/SpendSoul.ipa`: Prebuilt installable iOS application package.
+- `dist/SideForge.ipa`: Prebuilt installable iOS application package.
 - `main.m`: Native Objective-C runtime bootstrap creating WKWebView window.
-- `SpendSoul`: Mach-O 64-bit ARM64 executable binary.
+- `SideForge`: Mach-O 64-bit ARM64 executable binary.
 - `index.html`: Responsive mobile UI shell with dark-mode aesthetic.
 - `js/app.js`: Master application controller & state dispatcher.
 - `js/db.js`: Offline storage engine.
 - `js/analytics.js`: Financial calculation & graph rendering.
 - `js/currency.js`: Multi-currency exchange rate manager.
 - `js/receipts.js`: Camera and photo attachment bridge.
-- `build_ipa.py`: Automated IPA packaging script producing `dist/SpendSoul.ipa`.
+- `build_ipa.py`: Automated IPA packaging script producing `dist/SideForge.ipa`.
 - `Info.plist`: iOS bundle identifier and permission configurations.
 
 ## Target Audience

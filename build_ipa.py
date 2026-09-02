@@ -12,7 +12,7 @@ import sys
 def build_ipa():
     project_dir = os.path.dirname(os.path.abspath(__file__))
     dist_dir = os.path.join(project_dir, 'dist')
-    ipa_output_path = os.path.join(dist_dir, 'SpendSoul.ipa')
+    ipa_output_path = os.path.join(dist_dir, 'SideForge.ipa')
     
     print(f"[1/4] Preparing build directory: {dist_dir}")
     if os.path.exists(dist_dir):
@@ -21,7 +21,7 @@ def build_ipa():
     
     # Bundle items to include
     include_files = [
-        'SpendSoul',
+        'SideForge',
         'Info.plist',
         'index.html',
         'AppIcon.png',
@@ -55,8 +55,8 @@ def build_ipa():
             print(f"Error: Missing required directory '{d}'")
             sys.exit(1)
 
-    print("[3/4] Creating IPA archive structure (Payload/SpendSoul.app)...")
-    app_prefix = "Payload/SpendSoul.app"
+    print("[3/4] Creating IPA archive structure (Payload/SideForge.app)...")
+    app_prefix = "Payload/SideForge.app"
     
     with zipfile.ZipFile(ipa_output_path, 'w', compression=zipfile.ZIP_DEFLATED) as zipf:
         # Add root files
@@ -66,7 +66,7 @@ def build_ipa():
             
             # Create ZipInfo with Unix file attributes (0o755 for executable, 0o644 for regular files)
             zinfo = zipfile.ZipInfo.from_file(file_path, arcname)
-            if filename == 'SpendSoul':
+            if filename == 'SideForge':
                 # Mark Mach-O binary as executable (rwxr-xr-x)
                 zinfo.external_attr = (0o755 | 0o100000) << 16
             else:
@@ -92,7 +92,7 @@ def build_ipa():
                     print(f"  + Added: {arcname}")
 
     file_size_kb = os.path.getsize(ipa_output_path) / 1024
-    print(f"\n[4/4] SpendSoul IPA package created successfully!")
+    print(f"\n[4/4] SideForge IPA package created successfully!")
     print(f"  Primary Output: {ipa_output_path}")
     print(f"  Package size: {file_size_kb:.2f} KB ({file_size_kb/1024:.2f} MB)")
 
