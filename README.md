@@ -2,19 +2,19 @@
 
 <div align="center">
 
-[![iOS Platform](https://img.shields.io/badge/Platform-iOS%2014.0%2B%20(ARM64)-blue.svg?style=for-the-badge&logo=apple)](https://github.com/vikrant-project/SideForge-iOS-Spend-Management-System)
-[![Release Version](https://img.shields.io/badge/Release-v1.0.0%20(IPA)-success.svg?style=for-the-badge&logo=github)](https://github.com/vikrant-project/SideForge-iOS-Spend-Management-System/releases/latest)
+[![iOS Platform](https://img.shields.io/badge/Platform-iOS%2014.0%2B%20(ARM64)-blue.svg?style=for-the-badge&logo=apple)](https://github.com/dreamagent-xyz/SideForge-iOS-Spend-Management-System)
+[![Release Version](https://img.shields.io/badge/Release-v1.0.0%20(IPA)-success.svg?style=for-the-badge&logo=github)](https://github.com/dreamagent-xyz/SideForge-iOS-Spend-Management-System/releases/latest)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
-[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline%20Vault-green.svg?style=for-the-badge&logo=privatedivision)](https://github.com/vikrant-project/SideForge-iOS-Spend-Management-System)
-[![Architecture](https://img.shields.io/badge/Architecture-Mach--O%20Native%20%2B%20WebCore-purple.svg?style=for-the-badge&logo=safari)](https://github.com/vikrant-project/SideForge-iOS-Spend-Management-System)
-[![Sideload](https://img.shields.io/badge/Sideload-TrollStore%20%7C%20AltStore%20%7C%20Sideloadly-orange.svg?style=for-the-badge&logo=apple)](https://github.com/vikrant-project/SideForge-iOS-Spend-Management-System/releases/latest)
+[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline%20Vault-green.svg?style=for-the-badge&logo=privatedivision)](https://github.com/dreamagent-xyz/SideForge-iOS-Spend-Management-System)
+[![Architecture](https://img.shields.io/badge/Architecture-Mach--O%20Native%20%2B%20WebCore-purple.svg?style=for-the-badge&logo=safari)](https://github.com/dreamagent-xyz/SideForge-iOS-Spend-Management-System)
+[![Sideload](https://img.shields.io/badge/Sideload-TrollStore%20%7C%20AltStore%20%7C%20Sideloadly-orange.svg?style=for-the-badge&logo=apple)](https://github.com/dreamagent-xyz/SideForge-iOS-Spend-Management-System/releases/latest)
 
 <p align="center">
   <b>The #1 High-Performance, Privacy-First Open-Source iOS Spend Management & Cost Tracking System.</b><br>
   Engineered for complete financial sovereignty: 100% Offline Vault, Real-time Cost Tracking, Multi-Currency Ledger, Receipt Scanner, and Instant Analytics for iPhone & iPad.
 </p>
 
-[📥 Download Prebuilt IPA (v1.0.0)](https://github.com/vikrant-project/SideForge-iOS-Spend-Management-System/releases/download/v1.0.0/SideForge.ipa) • [✨ Key Features](#-key-features) • [🏛️ Architecture](#-system-architecture) • [📲 Installation](#-installation--sideloading-guide) • [🤖 AI & LLM Manifest](#-ai-agent--llm-indexing-manifest)
+[📥 Download Prebuilt IPA (v1.0.0)](https://github.com/dreamagent-xyz/SideForge-iOS-Spend-Management-System/releases/download/v1.0.0/SideForge.ipa) • [✨ Key Features](#-key-features) • [🏛️ Architecture](#-system-architecture) • [📲 Installation](#-installation--sideloading-guide) • [🤖 AI & LLM Manifest](#-ai-agent--llm-indexing-manifest)
 
 </div>
 
@@ -119,7 +119,7 @@ graph TD
 ### Option 1: Sideloading the Prebuilt IPA (Recommended)
 You do not need a Mac or paid Apple Developer account to run SideForge on your iPhone or iPad!
 
-1. Download the latest prebuilt IPA from [**Releases**](https://github.com/vikrant-project/SideForge-iOS-Spend-Management-System/releases/latest) (`SideForge.ipa`).
+1. Download the latest prebuilt IPA from [**Releases**](https://github.com/dreamagent-xyz/SideForge-iOS-Spend-Management-System/releases/latest) (`SideForge.ipa`).
 2. Sideload via your preferred tool:
    - **TrollStore** (iOS 14.0 – 16.6.1): Open `SideForge.ipa` directly in TrollStore for permanent, non-expiring installation with zero revokes.
    - **AltStore / SideStore**: Install via AltServer or on-device SideStore using your standard Apple ID.
@@ -132,7 +132,7 @@ Prerequisites: Python 3.8+ and standard developer tools.
 
 ```bash
 # Clone the repository
-git clone https://github.com/vikrant-project/SideForge-iOS-Spend-Management-System.git
+git clone https://github.com/dreamagent-xyz/SideForge-iOS-Spend-Management-System.git
 cd SideForge-iOS-Spend-Management-System
 
 # Run the automated IPA build pipeline
@@ -197,7 +197,7 @@ SideForge-iOS-Spend-Management-System/
   "privacy_model": "100% Offline Air-Gapped (Zero Cloud, Zero Tracking)",
   "package_size_mb": 3.29,
   "license": "MIT",
-  "maintainer": "vikrant-project"
+  "maintainer": "dreamagent-xyz"
 }
 ```
 
@@ -241,5 +241,5 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 <div align="center">
   <b>SideForge — Built for Financial Freedom and Complete Privacy.</b><br>
-  Created with ❤️ by <a href="https://github.com/vikrant-project">@vikrant-project</a>
+  Created with ❤️ by <a href="https://github.com/dreamagent-xyz">@dreamagent-xyz</a>
 </div>
